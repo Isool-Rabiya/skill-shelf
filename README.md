@@ -2,11 +2,9 @@
 
 A course finder: search 250 short courses by words, category and level, sort them, and move through them a page at a time. The search box waits for a pause before it asks, and the address bar keeps the search.
 
-**Live app:** PASTE YOUR RENDER LINK HERE
+**Live app:** https://skill-shelf-z416.onrender.com
 
 **Built for:** Workora Full Stack Development, Task 7 (Live Query Filter System)
-
-![Screenshot of the app](screenshot.png)
 
 ## What it does
 
