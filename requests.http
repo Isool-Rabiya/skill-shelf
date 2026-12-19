@@ -1,0 +1,41 @@
+# Sample requests for the Skill Shelf API.
+# In VS Code, install the "REST Client" extension and click "Send Request" above a request.
+# In a query string, + is a space and %2B is a plus sign.
+
+@base = http://localhost:3000
+
+### Every category and how many courses it has
+GET {{base}}/api/categories
+
+### Page 1: 12 courses, best rated first (no search yet, so every score is 0)
+GET {{base}}/api/courses
+
+### Search: every word must match, in any case
+GET {{base}}/api/courses?search=sql+joins
+
+### Two categories: the courses of both
+GET {{base}}/api/courses?category=AI,Analytics
+
+### Search, categories, level and sort together
+GET {{base}}/api/courses?search=python&category=AI,Analytics&level=Beginner&sort=shortest
+
+### Page 2, five at a time
+GET {{base}}/api/courses?limit=5&page=2
+
+### Past the last page: 200 and no courses
+GET {{base}}/api/courses?page=99
+
+### Text, not a pattern: expect 200 and no courses (not a 500)
+GET {{base}}/api/courses?search=c%2B%2B
+
+### Not a page number: expect 400
+GET {{base}}/api/courses?page=0
+
+### Too many at once: expect 400
+GET {{base}}/api/courses?limit=500
+
+### A category that does not exist: expect 400
+GET {{base}}/api/courses?category=Cooking
+
+### A sort that does not exist: expect 400
+GET {{base}}/api/courses?sort=price

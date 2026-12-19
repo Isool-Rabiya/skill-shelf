@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skill Shelf: find a short course</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="brand">
+        <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#c2410c"/>
+          <rect x="7.5" y="9" width="4" height="14" rx="1" fill="#fff"/>
+          <rect x="13.5" y="6.5" width="4" height="16.5" rx="1" fill="#fed7aa"/>
+          <rect x="19.5" y="10" width="4" height="13" rx="1" fill="#fff" transform="rotate(14 21.5 23)"/>
+          <rect x="6" y="23.5" width="20" height="2" rx="1" fill="#fff"/>
+        </svg>
+        Skill Shelf
+      </p>
+      <h1>Find a short course</h1>
+      <p class="lede">Search 250 courses in six categories, then narrow them down by level. The address bar keeps your search, so a link brings back the same list.</p>
+      <form class="search" id="search-form" role="search">
+        <label class="visually-hidden" for="search">Search courses</label>
+        <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+        <input type="search" id="search" name="search" maxlength="100" autocomplete="off" spellcheck="false"
+               placeholder="Try sql joins, figma or cloud security">
+        <span class="spinner" id="spinner" hidden></span>
+      </form>
+    </div>
+  </header>
+
+  <main class="wrap layout">
+    <aside class="filters" aria-label="Filters">
+      <fieldset>
+        <legend>Category</legend>
+        <div class="checks" id="categories"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Level</legend>
+        <div class="radios" id="levels">
+          <label><input type="radio" name="level" value="" checked> Any level</label>
+          <label><input type="radio" name="level" value="Beginner"> Beginner</label>
+          <label><input type="radio" name="level" value="Intermediate"> Intermediate</label>
+          <label><input type="radio" name="level" value="Advanced"> Advanced</label>
+        </div>
+      </fieldset>
+      <button type="button" class="text-button" id="clear">Clear filters</button>
+    </aside>
+
+    <section class="results" id="results" aria-label="Courses">
+      <div class="results-bar">
+        <p class="summary" id="summary" tabindex="-1" aria-live="polite">Loading courses...</p>
+        <label class="sort">
+          <span>Sort by</span>
+          <select id="sort">
+            <option value="relevance">Best match</option>
+            <option value="rating">Highest rated</option>
+            <option value="newest">Newest</option>
+            <option value="shortest">Shortest</option>
+          </select>
+        </label>
+      </div>
+      <div class="progress" aria-hidden="true"></div>
+      <ul class="grid" id="grid"></ul>
+      <div class="state" id="empty" hidden>
+        <h2>No courses match</h2>
+        <p>Check the spelling, use fewer words, or untick a category.</p>
+        <button type="button" class="button" id="empty-clear">Clear search and filters</button>
+      </div>
+      <div class="state error" id="error" role="alert" hidden>
+        <h2>Could not load the courses</h2>
+        <p id="error-text"></p>
+        <button type="button" class="button" id="retry">Try again</button>
+      </div>
+      <nav class="pager" id="pager" aria-label="Pages" hidden></nav>
+    </section>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

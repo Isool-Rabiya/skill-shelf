@@ -1,0 +1,4502 @@
+[
+  {
+    "id": 1,
+    "title": "Advanced Statistics for Analysts",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 175,
+    "rating": 4.0,
+    "reviews": 100,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2023-12-02",
+    "tags": [
+      "statistics",
+      "confidence intervals",
+      "hypothesis tests"
+    ],
+    "summary": "Averages, spread, confidence intervals and p-values, explained with everyday examples. Short videos, each with a practice file."
+  },
+  {
+    "id": 2,
+    "title": "TypeScript Generics in 20 Minutes",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 230,
+    "rating": 4.3,
+    "reviews": 482,
+    "author": "Arjun Nair",
+    "publishedAt": "2024-08-26",
+    "tags": [
+      "typescript",
+      "generics",
+      "types"
+    ],
+    "summary": "Write functions and components that work with many types and still catch mistakes. Short videos, each with a practice file."
+  },
+  {
+    "id": 3,
+    "title": "Hands-on Design Systems: Build a small component library",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 390,
+    "rating": 4.7,
+    "reviews": 139,
+    "author": "Tanvi Shah",
+    "publishedAt": "2023-05-23",
+    "tags": [
+      "design systems",
+      "components",
+      "tokens"
+    ],
+    "summary": "Turn repeated decisions into tokens and components a whole team can reuse. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 4,
+    "title": "Neural Network Basics Cheat Sheet",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 22,
+    "rating": 4.4,
+    "reviews": 37,
+    "author": "Kiran Reddy",
+    "publishedAt": "2025-06-07",
+    "tags": [
+      "neural networks",
+      "deep learning",
+      "python"
+    ],
+    "summary": "Layers, weights and training loops explained with small, runnable examples. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 5,
+    "title": "Getting Started with React Hooks",
+    "category": "Development",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 22,
+    "rating": 3.9,
+    "reviews": 31,
+    "author": "Chloe Martin",
+    "publishedAt": "2026-07-13",
+    "tags": [
+      "react",
+      "hooks",
+      "state"
+    ],
+    "summary": "State, effects and custom hooks, and the rules that keep components predictable. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 6,
+    "title": "Usability Testing in Plain Words",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 29,
+    "rating": 5.0,
+    "reviews": 93,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2025-03-22",
+    "tags": [
+      "usability",
+      "testing",
+      "research"
+    ],
+    "summary": "Plan tasks, watch people use a design and turn what you see into fixes. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 7,
+    "title": "Figma Auto Layout in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 210,
+    "rating": 4.3,
+    "reviews": 122,
+    "author": "Zoya Khan",
+    "publishedAt": "2023-06-06",
+    "tags": [
+      "figma",
+      "auto layout",
+      "components"
+    ],
+    "summary": "Frames that grow and shrink with their content, so designs stay neat when text changes. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 8,
+    "title": "Classification with scikit-learn in Practice: Live Workshop",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 165,
+    "rating": 4.3,
+    "reviews": 163,
+    "author": "Ananya Iyer",
+    "publishedAt": "2023-05-30",
+    "tags": [
+      "python",
+      "scikit-learn",
+      "classification"
+    ],
+    "summary": "Train, test and compare classifiers on a labelled dataset, and read a confusion matrix. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 9,
+    "title": "Your First Steps in KPI Design",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 270,
+    "rating": 4.4,
+    "reviews": 20,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2025-10-14",
+    "tags": [
+      "kpis",
+      "metrics",
+      "dashboards"
+    ],
+    "summary": "Pick measures that match goals, define them exactly and avoid numbers that mislead. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 10,
+    "title": "Getting Started with Python for Web Scraping",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 22,
+    "rating": 5.0,
+    "reviews": 75,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-05-03",
+    "tags": [
+      "python",
+      "scraping",
+      "automation"
+    ],
+    "summary": "Fetch pages, parse HTML and collect data politely, within a site's rules. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 11,
+    "title": "Getting Started with Embeddings and Semantic Search",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 28,
+    "rating": null,
+    "reviews": 0,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2023-11-08",
+    "tags": [
+      "embeddings",
+      "vector search",
+      "llms"
+    ],
+    "summary": "Turn text into vectors and find the closest matches, even when the words differ. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 12,
+    "title": "Advanced Network Scanning with Nmap",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 120,
+    "rating": 4.6,
+    "reviews": 370,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2026-07-28",
+    "tags": [
+      "nmap",
+      "networks",
+      "scanning"
+    ],
+    "summary": "Find open ports and services on machines you are allowed to test. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 13,
+    "title": "Project: An accessible signup form",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 390,
+    "rating": 4.9,
+    "reviews": 288,
+    "author": "Kabir Anand",
+    "publishedAt": "2026-09-24",
+    "tags": [
+      "accessibility",
+      "html",
+      "aria"
+    ],
+    "summary": "Semantic HTML, focus order, labels and when to reach for ARIA. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 14,
+    "title": "Web Accessibility for Developers Clinic: Questions and Answers",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 90,
+    "rating": 4.3,
+    "reviews": 118,
+    "author": "Sana Qureshi",
+    "publishedAt": "2024-08-29",
+    "tags": [
+      "accessibility",
+      "html",
+      "aria"
+    ],
+    "summary": "Semantic HTML, focus order, labels and when to reach for ARIA. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 15,
+    "title": "Kubernetes Fundamentals Clinic: Questions and Answers",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 120,
+    "rating": 4.2,
+    "reviews": 16,
+    "author": "Priya Raman",
+    "publishedAt": "2023-05-06",
+    "tags": [
+      "kubernetes",
+      "containers",
+      "deployments"
+    ],
+    "summary": "Pods, deployments and services, and what Kubernetes does when something crashes. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 16,
+    "title": "Your First Steps in Wireframing",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 540,
+    "rating": 4.0,
+    "reviews": 727,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2026-02-19",
+    "tags": [
+      "wireframes",
+      "layout",
+      "ux"
+    ],
+    "summary": "Sketch layouts quickly, test the flow and change direction before anything is polished. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 17,
+    "title": "Azure Fundamentals for Beginners",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 390,
+    "rating": 4.1,
+    "reviews": 431,
+    "author": "Hana Sato",
+    "publishedAt": "2025-02-03",
+    "tags": [
+      "azure",
+      "cloud",
+      "virtual networks"
+    ],
+    "summary": "The main Azure services, resource groups and how to keep a project tidy. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 18,
+    "title": "Advanced Node.js Streams",
+    "category": "Development",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 195,
+    "rating": 4.3,
+    "reviews": 19,
+    "author": "Omar Haddad",
+    "publishedAt": "2024-06-11",
+    "tags": [
+      "node.js",
+      "streams",
+      "files"
+    ],
+    "summary": "Read and transform big files piece by piece without running out of memory. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 19,
+    "title": "Build a header policy for a website",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 510,
+    "rating": 4.1,
+    "reviews": 128,
+    "author": "Mateo Garcia",
+    "publishedAt": "2024-07-13",
+    "tags": [
+      "headers",
+      "web security",
+      "csp"
+    ],
+    "summary": "Content-Security-Policy, HSTS and other headers that close whole classes of attacks. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 20,
+    "title": "Hands-on REST APIs with Express: Build a notes API",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 150,
+    "rating": 4.3,
+    "reviews": 244,
+    "author": "Aditya Kulkarni",
+    "publishedAt": "2026-03-22",
+    "tags": [
+      "node.js",
+      "express",
+      "apis"
+    ],
+    "summary": "Routes, status codes, validation and JSON errors in a small Node.js server. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 21,
+    "title": "Hands-on Cloud Cost Control: Build a monthly cost alert",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 330,
+    "rating": 4.0,
+    "reviews": 819,
+    "author": "Chloe Martin",
+    "publishedAt": "2025-07-15",
+    "tags": [
+      "costs",
+      "budgets",
+      "cloud"
+    ],
+    "summary": "Read a cloud bill, set budgets and switch off what nobody uses. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 22,
+    "title": "A Visual Guide to Object Storage with S3",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 145,
+    "rating": 4.4,
+    "reviews": 587,
+    "author": "Tanvi Shah",
+    "publishedAt": "2025-06-14",
+    "tags": [
+      "aws",
+      "s3",
+      "storage"
+    ],
+    "summary": "Buckets, permissions, versioning and sharing files safely with signed links. Short videos, each with a practice file."
+  },
+  {
+    "id": 23,
+    "title": "Design Systems: The Essentials",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 175,
+    "rating": 4.2,
+    "reviews": 292,
+    "author": "Mateo Garcia",
+    "publishedAt": "2023-06-21",
+    "tags": [
+      "design systems",
+      "components",
+      "tokens"
+    ],
+    "summary": "Turn repeated decisions into tokens and components a whole team can reuse. Short videos, each with a practice file."
+  },
+  {
+    "id": 24,
+    "title": "Typography Basics Explained",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 25,
+    "rating": 4.1,
+    "reviews": 85,
+    "author": "Hana Sato",
+    "publishedAt": "2023-06-21",
+    "tags": [
+      "typography",
+      "fonts",
+      "readability"
+    ],
+    "summary": "Choose fonts, sizes and line lengths that make long text easy to read. Short videos, each with a practice file."
+  },
+  {
+    "id": 25,
+    "title": "Linux Server Admin Cheat Sheet",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 10,
+    "rating": 4.6,
+    "reviews": 81,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2025-02-19",
+    "tags": [
+      "linux",
+      "ssh",
+      "servers"
+    ],
+    "summary": "Users, permissions, services and updates on a fresh server over SSH. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 26,
+    "title": "Data Labelling for Beginners",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 65,
+    "rating": 4.5,
+    "reviews": 97,
+    "author": "Ananya Iyer",
+    "publishedAt": "2024-03-22",
+    "tags": [
+      "datasets",
+      "labelling",
+      "quality"
+    ],
+    "summary": "Write clear labelling rules, measure agreement between labellers and fix noisy labels. Short videos, each with a practice file."
+  },
+  {
+    "id": 27,
+    "title": "Secure Code Review in Plain Words",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 15,
+    "rating": null,
+    "reviews": 0,
+    "author": "Tanvi Shah",
+    "publishedAt": "2025-01-02",
+    "tags": [
+      "code review",
+      "secure coding",
+      "vulnerabilities"
+    ],
+    "summary": "Read code like an attacker: injection, broken access checks and leaked secrets. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 28,
+    "title": "Responsible AI Cheat Sheet",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 9,
+    "rating": 3.8,
+    "reviews": 1049,
+    "author": "Omar Haddad",
+    "publishedAt": "2025-05-28",
+    "tags": [
+      "ethics",
+      "bias",
+      "fairness"
+    ],
+    "summary": "Spot unfair outcomes, document a model honestly and decide when not to use one. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 29,
+    "title": "Password Storage Cheat Sheet",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 15,
+    "rating": 4.5,
+    "reviews": 152,
+    "author": "Zoya Khan",
+    "publishedAt": "2026-01-31",
+    "tags": [
+      "passwords",
+      "hashing",
+      "bcrypt"
+    ],
+    "summary": "Hashing, salts and slow algorithms, and why passwords are never stored as text. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 30,
+    "title": "Time Series Forecasting Cheat Sheet",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 26,
+    "rating": 4.3,
+    "reviews": 900,
+    "author": "Lena Fischer",
+    "publishedAt": "2023-06-05",
+    "tags": [
+      "forecasting",
+      "time series",
+      "python"
+    ],
+    "summary": "Trends, seasons and simple forecasting models, checked against what really happened. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 31,
+    "title": "A Visual Guide to SQL Window Functions",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 210,
+    "rating": 4.2,
+    "reviews": 292,
+    "author": "Priya Raman",
+    "publishedAt": "2024-11-10",
+    "tags": [
+      "sql",
+      "window functions",
+      "ranking"
+    ],
+    "summary": "Running totals, rankings and month-on-month change with OVER and PARTITION BY. Short videos, each with a practice file."
+  },
+  {
+    "id": 32,
+    "title": "A/B Testing in 30 Minutes",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 40,
+    "rating": 4.1,
+    "reviews": 991,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2024-02-22",
+    "tags": [
+      "experiments",
+      "statistics",
+      "a/b testing"
+    ],
+    "summary": "Plan a test, choose a sample size and decide whether a difference is real or just noise. Short videos, each with a practice file."
+  },
+  {
+    "id": 33,
+    "title": "Colour and Contrast Workshop",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 270,
+    "rating": 3.9,
+    "reviews": 61,
+    "author": "Kavya Menon",
+    "publishedAt": "2025-03-02",
+    "tags": [
+      "colour",
+      "contrast",
+      "accessibility"
+    ],
+    "summary": "Pick colours that work together and pass contrast checks for every text size. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 34,
+    "title": "TypeScript Generics Cheat Sheet",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 35,
+    "rating": 4.1,
+    "reviews": 64,
+    "author": "Ananya Iyer",
+    "publishedAt": "2023-12-31",
+    "tags": [
+      "typescript",
+      "generics",
+      "types"
+    ],
+    "summary": "Write functions and components that work with many types and still catch mistakes. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 35,
+    "title": "Build a web server on a virtual machine",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 510,
+    "rating": 4.5,
+    "reviews": 178,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-01-15",
+    "tags": [
+      "aws",
+      "ec2",
+      "virtual machines"
+    ],
+    "summary": "Launch, connect to and secure a virtual server, then stop it before it costs money. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 36,
+    "title": "Model Evaluation: The Essentials",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 55,
+    "rating": 4.4,
+    "reviews": 282,
+    "author": "Mateo Garcia",
+    "publishedAt": "2023-03-31",
+    "tags": [
+      "metrics",
+      "precision and recall",
+      "validation"
+    ],
+    "summary": "Accuracy, precision, recall and cross-validation, and why one number is never enough. Short videos, each with a practice file."
+  },
+  {
+    "id": 37,
+    "title": "Azure Fundamentals: The Essentials",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 125,
+    "rating": 4.1,
+    "reviews": 145,
+    "author": "Mateo Garcia",
+    "publishedAt": "2023-03-14",
+    "tags": [
+      "azure",
+      "cloud",
+      "virtual networks"
+    ],
+    "summary": "The main Azure services, resource groups and how to keep a project tidy. Short videos, each with a practice file."
+  },
+  {
+    "id": 38,
+    "title": "Cryptography Basics Cheat Sheet",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 12,
+    "rating": 4.4,
+    "reviews": 144,
+    "author": "Neha Joshi",
+    "publishedAt": "2024-06-26",
+    "tags": [
+      "cryptography",
+      "encryption",
+      "tls"
+    ],
+    "summary": "Symmetric and public-key encryption, signatures and what TLS does for you. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 39,
+    "title": "AWS EC2 Basics in Plain Words",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 28,
+    "rating": 3.9,
+    "reviews": 384,
+    "author": "Rohan Deshpande",
+    "publishedAt": "2025-12-24",
+    "tags": [
+      "aws",
+      "ec2",
+      "virtual machines"
+    ],
+    "summary": "Launch, connect to and secure a virtual server, then stop it before it costs money. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 40,
+    "title": "Project: A database for a blog",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 540,
+    "rating": 4.7,
+    "reviews": 97,
+    "author": "Ananya Iyer",
+    "publishedAt": "2025-05-23",
+    "tags": [
+      "sql",
+      "databases",
+      "postgresql"
+    ],
+    "summary": "Tables, keys, indexes and queries that a web app actually needs. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 41,
+    "title": "Hands-on SQL Window Functions: Build a sales leaderboard",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 210,
+    "rating": 4.5,
+    "reviews": 119,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2026-03-14",
+    "tags": [
+      "sql",
+      "window functions",
+      "ranking"
+    ],
+    "summary": "Running totals, rankings and month-on-month change with OVER and PARTITION BY. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 42,
+    "title": "Getting Started with Icon Design",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 25,
+    "rating": 4.3,
+    "reviews": 136,
+    "author": "Daniel Okafor",
+    "publishedAt": "2025-08-06",
+    "tags": [
+      "icons",
+      "illustration",
+      "visual design"
+    ],
+    "summary": "Draw clear icons on a grid, with consistent strokes, corners and weight. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 43,
+    "title": "Linux Server Admin Explained",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 20,
+    "rating": 4.7,
+    "reviews": 72,
+    "author": "Nisha Thomas",
+    "publishedAt": "2023-07-23",
+    "tags": [
+      "linux",
+      "ssh",
+      "servers"
+    ],
+    "summary": "Users, permissions, services and updates on a fresh server over SSH. Short videos, each with a practice file."
+  },
+  {
+    "id": 44,
+    "title": "A Visual Guide to Python for Web Scraping",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 185,
+    "rating": 4.9,
+    "reviews": 447,
+    "author": "Tanvi Shah",
+    "publishedAt": "2026-11-06",
+    "tags": [
+      "python",
+      "scraping",
+      "automation"
+    ],
+    "summary": "Fetch pages, parse HTML and collect data politely, within a site's rules. Short videos, each with a practice file."
+  },
+  {
+    "id": 45,
+    "title": "SQL Joins: A Practical Guide",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 21,
+    "rating": 3.7,
+    "reviews": 288,
+    "author": "Kavya Menon",
+    "publishedAt": "2023-01-20",
+    "tags": [
+      "sql",
+      "joins",
+      "databases"
+    ],
+    "summary": "Inner, left and full joins on a small library database, and the mistakes that double your row counts. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 46,
+    "title": "Neural Network Basics Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 4.2,
+    "reviews": 309,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2025-01-30",
+    "tags": [
+      "neural networks",
+      "deep learning",
+      "python"
+    ],
+    "summary": "Layers, weights and training loops explained with small, runnable examples. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 47,
+    "title": "Classification with scikit-learn for Beginners",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 13,
+    "rating": 3.6,
+    "reviews": 478,
+    "author": "Grace Mensah",
+    "publishedAt": "2024-07-03",
+    "tags": [
+      "python",
+      "scikit-learn",
+      "classification"
+    ],
+    "summary": "Train, test and compare classifiers on a labelled dataset, and read a confusion matrix. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 48,
+    "title": "Neural Network Basics in 15 Minutes",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 85,
+    "rating": 4.3,
+    "reviews": 136,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2025-04-30",
+    "tags": [
+      "neural networks",
+      "deep learning",
+      "python"
+    ],
+    "summary": "Layers, weights and training loops explained with small, runnable examples. Short videos, each with a practice file."
+  },
+  {
+    "id": 49,
+    "title": "Your First Steps in Burp Suite Basics",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 210,
+    "rating": 4.4,
+    "reviews": 19,
+    "author": "Chloe Martin",
+    "publishedAt": "2024-01-30",
+    "tags": [
+      "burp suite",
+      "web testing",
+      "proxies"
+    ],
+    "summary": "Intercept, change and replay requests to test a web app you are allowed to test. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 50,
+    "title": "Logs and Monitoring in Practice: Live Workshop",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 150,
+    "rating": 4.7,
+    "reviews": 210,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-10-09",
+    "tags": [
+      "monitoring",
+      "logs",
+      "alerts"
+    ],
+    "summary": "Collect logs, chart response times and get an alert before users notice a problem. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 51,
+    "title": "Project: An uptime dashboard",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 180,
+    "rating": 4.3,
+    "reviews": 399,
+    "author": "Rohan Deshpande",
+    "publishedAt": "2025-09-15",
+    "tags": [
+      "monitoring",
+      "logs",
+      "alerts"
+    ],
+    "summary": "Collect logs, chart response times and get an alert before users notice a problem. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 52,
+    "title": "Data Labelling: A Practical Guide",
+    "category": "AI",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 30,
+    "rating": 4.6,
+    "reviews": 273,
+    "author": "Hana Sato",
+    "publishedAt": "2026-07-19",
+    "tags": [
+      "datasets",
+      "labelling",
+      "quality"
+    ],
+    "summary": "Write clear labelling rules, measure agreement between labellers and fix noisy labels. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 53,
+    "title": "Getting Started with Network Scanning with Nmap",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 21,
+    "rating": 4.2,
+    "reviews": 130,
+    "author": "Kavya Menon",
+    "publishedAt": "2024-06-16",
+    "tags": [
+      "nmap",
+      "networks",
+      "scanning"
+    ],
+    "summary": "Find open ports and services on machines you are allowed to test. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 54,
+    "title": "Colour and Contrast: A Practical Guide",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 14,
+    "rating": 4.2,
+    "reviews": 432,
+    "author": "Chloe Martin",
+    "publishedAt": "2024-06-05",
+    "tags": [
+      "colour",
+      "contrast",
+      "accessibility"
+    ],
+    "summary": "Pick colours that work together and pass contrast checks for every text size. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 55,
+    "title": "Recommender Systems in Plain Words",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 25,
+    "rating": 4.3,
+    "reviews": 300,
+    "author": "Hana Sato",
+    "publishedAt": "2023-12-30",
+    "tags": [
+      "recommendations",
+      "collaborative filtering",
+      "python"
+    ],
+    "summary": "Suggest items from what similar people liked, and test whether the suggestions help. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 56,
+    "title": "Model Evaluation in Plain Words",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 27,
+    "rating": 4.4,
+    "reviews": 155,
+    "author": "Priya Raman",
+    "publishedAt": "2026-10-26",
+    "tags": [
+      "metrics",
+      "precision and recall",
+      "validation"
+    ],
+    "summary": "Accuracy, precision, recall and cross-validation, and why one number is never enough. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 57,
+    "title": "Getting Started with A/B Testing",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 8,
+    "rating": 4.2,
+    "reviews": 83,
+    "author": "Priya Raman",
+    "publishedAt": "2026-02-18",
+    "tags": [
+      "experiments",
+      "statistics",
+      "a/b testing"
+    ],
+    "summary": "Plan a test, choose a sample size and decide whether a difference is real or just noise. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 58,
+    "title": "Getting Started with Phishing Awareness",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 32,
+    "rating": 4.9,
+    "reviews": 187,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2025-06-26",
+    "tags": [
+      "phishing",
+      "email",
+      "social engineering"
+    ],
+    "summary": "Recognise fake emails, links and pages before you click or type anything. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 59,
+    "title": "GraphQL Basics Clinic: Questions and Answers",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 300,
+    "rating": 5.0,
+    "reviews": 125,
+    "author": "Rohan Deshpande",
+    "publishedAt": "2023-02-09",
+    "tags": [
+      "graphql",
+      "apis",
+      "schemas"
+    ],
+    "summary": "Schemas, queries and resolvers, and when GraphQL beats REST (and when it does not). A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 60,
+    "title": "A Visual Guide to Responsible AI",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 205,
+    "rating": 3.8,
+    "reviews": 45,
+    "author": "Mateo Garcia",
+    "publishedAt": "2026-01-25",
+    "tags": [
+      "ethics",
+      "bias",
+      "fairness"
+    ],
+    "summary": "Spot unfair outcomes, document a model honestly and decide when not to use one. Short videos, each with a practice file."
+  },
+  {
+    "id": 61,
+    "title": "Hands-on User Interviews: Build an interview guide",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 360,
+    "rating": 4.4,
+    "reviews": 309,
+    "author": "Kiran Reddy",
+    "publishedAt": "2023-10-12",
+    "tags": [
+      "research",
+      "interviews",
+      "users"
+    ],
+    "summary": "Ask questions that get honest stories instead of polite opinions. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 62,
+    "title": "KPI Design for Beginners",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 195,
+    "rating": 3.3,
+    "reviews": 2587,
+    "author": "Nisha Thomas",
+    "publishedAt": "2025-08-18",
+    "tags": [
+      "kpis",
+      "metrics",
+      "dashboards"
+    ],
+    "summary": "Pick measures that match goals, define them exactly and avoid numbers that mislead. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 63,
+    "title": "Hands-on Mobile Navigation Patterns: Build navigation for a recipe app",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 510,
+    "rating": 4.8,
+    "reviews": 206,
+    "author": "Omar Haddad",
+    "publishedAt": "2024-08-31",
+    "tags": [
+      "mobile",
+      "navigation",
+      "ux"
+    ],
+    "summary": "Tab bars, menus and gestures, and how to choose between them for small screens. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 64,
+    "title": "Linear Regression for Beginners",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 33,
+    "rating": 5.0,
+    "reviews": 330,
+    "author": "Kavya Menon",
+    "publishedAt": "2026-07-26",
+    "tags": [
+      "regression",
+      "statistics",
+      "python"
+    ],
+    "summary": "Fit a line, read the coefficients and check whether the model can be trusted. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 65,
+    "title": "UX Writing for Beginners",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 90,
+    "rating": 4.8,
+    "reviews": 109,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-02-29",
+    "tags": [
+      "ux writing",
+      "microcopy",
+      "content"
+    ],
+    "summary": "Buttons, labels and error messages that tell people exactly what to do next. Short videos, each with a practice file."
+  },
+  {
+    "id": 66,
+    "title": "UX Writing in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 3.8,
+    "reviews": 144,
+    "author": "Tanvi Shah",
+    "publishedAt": "2024-07-25",
+    "tags": [
+      "ux writing",
+      "microcopy",
+      "content"
+    ],
+    "summary": "Buttons, labels and error messages that tell people exactly what to do next. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 67,
+    "title": "Git Branching: A Practical Guide",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 8,
+    "rating": 4.2,
+    "reviews": 160,
+    "author": "Sana Qureshi",
+    "publishedAt": "2024-03-22",
+    "tags": [
+      "git",
+      "branches",
+      "version control"
+    ],
+    "summary": "Branches, merges, rebases and fixing the conflicts that happen along the way. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 68,
+    "title": "Build a price tracker",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 240,
+    "rating": 4.0,
+    "reviews": 1620,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2024-08-08",
+    "tags": [
+      "python",
+      "scraping",
+      "automation"
+    ],
+    "summary": "Fetch pages, parse HTML and collect data politely, within a site's rules. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 69,
+    "title": "Accessible Design Cheat Sheet",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 32,
+    "rating": 4.4,
+    "reviews": 265,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2024-04-16",
+    "tags": [
+      "accessibility",
+      "inclusive design",
+      "wcag"
+    ],
+    "summary": "Design for keyboards, screen readers, low vision and slow connections from the start. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 70,
+    "title": "Advanced Google Sheets Formulas",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 35,
+    "rating": 4.2,
+    "reviews": 67,
+    "author": "Grace Mensah",
+    "publishedAt": "2026-05-30",
+    "tags": [
+      "google sheets",
+      "formulas",
+      "spreadsheets"
+    ],
+    "summary": "XLOOKUP, FILTER, QUERY and ARRAYFORMULA for sheets that update themselves. Short videos, each with a practice file."
+  },
+  {
+    "id": 71,
+    "title": "Recommender Systems Clinic: Questions and Answers",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 4.8,
+    "reviews": 346,
+    "author": "Omar Haddad",
+    "publishedAt": "2025-01-15",
+    "tags": [
+      "recommendations",
+      "collaborative filtering",
+      "python"
+    ],
+    "summary": "Suggest items from what similar people liked, and test whether the suggestions help. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 72,
+    "title": "Build a spam filter",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 480,
+    "rating": 3.7,
+    "reviews": 53,
+    "author": "Kabir Anand",
+    "publishedAt": "2026-06-03",
+    "tags": [
+      "python",
+      "scikit-learn",
+      "classification"
+    ],
+    "summary": "Train, test and compare classifiers on a labelled dataset, and read a confusion matrix. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 73,
+    "title": "Project: A two-service app on a cluster",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 360,
+    "rating": 4.6,
+    "reviews": 75,
+    "author": "Ananya Iyer",
+    "publishedAt": "2025-03-06",
+    "tags": [
+      "kubernetes",
+      "containers",
+      "deployments"
+    ],
+    "summary": "Pods, deployments and services, and what Kubernetes does when something crashes. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 74,
+    "title": "Build a study-notes helper",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 210,
+    "rating": 4.8,
+    "reviews": 77,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-04-03",
+    "tags": [
+      "prompts",
+      "llms",
+      "chatbots"
+    ],
+    "summary": "Write prompts that give steady, checkable answers: roles, examples, formats and limits. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 75,
+    "title": "Excel Pivot Tables Workshop",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 90,
+    "rating": 4.1,
+    "reviews": 438,
+    "author": "Priya Raman",
+    "publishedAt": "2023-05-15",
+    "tags": [
+      "excel",
+      "pivot tables",
+      "spreadsheets"
+    ],
+    "summary": "Group, filter and summarise thousands of rows in a few clicks, then refresh when the data changes. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 76,
+    "title": "Kubernetes Fundamentals in 60 Minutes",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 100,
+    "rating": 4.5,
+    "reviews": 422,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2023-06-08",
+    "tags": [
+      "kubernetes",
+      "containers",
+      "deployments"
+    ],
+    "summary": "Pods, deployments and services, and what Kubernetes does when something crashes. Short videos, each with a practice file."
+  },
+  {
+    "id": 77,
+    "title": "A Visual Guide to Embeddings and Semantic Search",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 85,
+    "rating": 4.6,
+    "reviews": 899,
+    "author": "Siddharth Jain",
+    "publishedAt": "2026-05-03",
+    "tags": [
+      "embeddings",
+      "vector search",
+      "llms"
+    ],
+    "summary": "Turn text into vectors and find the closest matches, even when the words differ. Short videos, each with a practice file."
+  },
+  {
+    "id": 78,
+    "title": "A Visual Guide to Mobile Navigation Patterns",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 195,
+    "rating": 3.8,
+    "reviews": 404,
+    "author": "Vikram Rao",
+    "publishedAt": "2024-11-08",
+    "tags": [
+      "mobile",
+      "navigation",
+      "ux"
+    ],
+    "summary": "Tab bars, menus and gestures, and how to choose between them for small screens. Short videos, each with a practice file."
+  },
+  {
+    "id": 79,
+    "title": "REST APIs with Express in Practice: Live Workshop",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 4.5,
+    "reviews": 193,
+    "author": "Lena Fischer",
+    "publishedAt": "2024-03-29",
+    "tags": [
+      "node.js",
+      "express",
+      "apis"
+    ],
+    "summary": "Routes, status codes, validation and JSON errors in a small Node.js server. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 80,
+    "title": "Prompt Writing Cheat Sheet",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 28,
+    "rating": 4.1,
+    "reviews": 148,
+    "author": "Kabir Anand",
+    "publishedAt": "2023-06-26",
+    "tags": [
+      "prompts",
+      "llms",
+      "chatbots"
+    ],
+    "summary": "Write prompts that give steady, checkable answers: roles, examples, formats and limits. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 81,
+    "title": "Getting Started with Docker Containers",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 12,
+    "rating": 4.6,
+    "reviews": 778,
+    "author": "Arjun Nair",
+    "publishedAt": "2023-09-30",
+    "tags": [
+      "docker",
+      "containers",
+      "images"
+    ],
+    "summary": "Write a Dockerfile, build small images and run several containers together. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 82,
+    "title": "Data Cleaning with pandas for Beginners",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 20,
+    "rating": 4.3,
+    "reviews": 145,
+    "author": "Neha Joshi",
+    "publishedAt": "2024-07-18",
+    "tags": [
+      "python",
+      "pandas",
+      "data cleaning"
+    ],
+    "summary": "Find and fix missing values, duplicates, wrong types and messy text in a survey file. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 83,
+    "title": "Git Branching in Practice: Live Workshop",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 195,
+    "rating": 5.0,
+    "reviews": 21,
+    "author": "Mateo Garcia",
+    "publishedAt": "2026-01-17",
+    "tags": [
+      "git",
+      "branches",
+      "version control"
+    ],
+    "summary": "Branches, merges, rebases and fixing the conflicts that happen along the way. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 84,
+    "title": "Hands-on GraphQL Basics: Build a GraphQL book API",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 480,
+    "rating": 4.9,
+    "reviews": 82,
+    "author": "Neha Joshi",
+    "publishedAt": "2025-07-01",
+    "tags": [
+      "graphql",
+      "apis",
+      "schemas"
+    ],
+    "summary": "Schemas, queries and resolvers, and when GraphQL beats REST (and when it does not). You finish with a working project for your portfolio."
+  },
+  {
+    "id": 85,
+    "title": "Serverless Functions: The Essentials",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 35,
+    "rating": 4.5,
+    "reviews": 234,
+    "author": "Neha Joshi",
+    "publishedAt": "2023-05-21",
+    "tags": [
+      "serverless",
+      "lambda",
+      "apis"
+    ],
+    "summary": "Run code without a server to manage, triggered by requests, files and schedules. Short videos, each with a practice file."
+  },
+  {
+    "id": 86,
+    "title": "Cloud Cost Control: A Practical Guide",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 30,
+    "rating": 4.9,
+    "reviews": 95,
+    "author": "Siddharth Jain",
+    "publishedAt": "2025-10-17",
+    "tags": [
+      "costs",
+      "budgets",
+      "cloud"
+    ],
+    "summary": "Read a cloud bill, set budgets and switch off what nobody uses. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 87,
+    "title": "Data Storytelling in Practice: Live Workshop",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 225,
+    "rating": 4.4,
+    "reviews": 637,
+    "author": "Kiran Reddy",
+    "publishedAt": "2024-04-05",
+    "tags": [
+      "charts",
+      "visualisation",
+      "presentations"
+    ],
+    "summary": "Choose the right chart, cut the clutter and lead people to the point in one slide. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 88,
+    "title": "Excel Pivot Tables for Beginners",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 55,
+    "rating": 3.9,
+    "reviews": 160,
+    "author": "Arjun Nair",
+    "publishedAt": "2024-11-17",
+    "tags": [
+      "excel",
+      "pivot tables",
+      "spreadsheets"
+    ],
+    "summary": "Group, filter and summarise thousands of rows in a few clicks, then refresh when the data changes. Short videos, each with a practice file."
+  },
+  {
+    "id": 89,
+    "title": "Build an accessibility review",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 450,
+    "rating": 4.6,
+    "reviews": 36,
+    "author": "Daniel Okafor",
+    "publishedAt": "2025-08-09",
+    "tags": [
+      "accessibility",
+      "inclusive design",
+      "wcag"
+    ],
+    "summary": "Design for keyboards, screen readers, low vision and slow connections from the start. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 90,
+    "title": "Cryptography Basics Explained",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 60,
+    "rating": 4.6,
+    "reviews": 326,
+    "author": "Mateo Garcia",
+    "publishedAt": "2026-01-01",
+    "tags": [
+      "cryptography",
+      "encryption",
+      "tls"
+    ],
+    "summary": "Symmetric and public-key encryption, signatures and what TLS does for you. Short videos, each with a practice file."
+  },
+  {
+    "id": 91,
+    "title": "AWS EC2 Basics Workshop",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 4.7,
+    "reviews": 854,
+    "author": "Samuel Boateng",
+    "publishedAt": "2023-03-04",
+    "tags": [
+      "aws",
+      "ec2",
+      "virtual machines"
+    ],
+    "summary": "Launch, connect to and secure a virtual server, then stop it before it costs money. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 92,
+    "title": "Cohort Analysis in Practice: Live Workshop",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 270,
+    "rating": 3.9,
+    "reviews": 164,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-02-02",
+    "tags": [
+      "retention",
+      "cohorts",
+      "sql"
+    ],
+    "summary": "Group users by the month they joined and see who keeps coming back. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 93,
+    "title": "SQL Joins for Beginners",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 285,
+    "rating": 4.6,
+    "reviews": 52,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2024-03-16",
+    "tags": [
+      "sql",
+      "joins",
+      "databases"
+    ],
+    "summary": "Inner, left and full joins on a small library database, and the mistakes that double your row counts. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 94,
+    "title": "Hands-on Icon Design: Build a set of twelve matching icons",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 420,
+    "rating": 3.4,
+    "reviews": 1384,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2025-09-09",
+    "tags": [
+      "icons",
+      "illustration",
+      "visual design"
+    ],
+    "summary": "Draw clear icons on a grid, with consistent strokes, corners and weight. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 95,
+    "title": "OWASP Top 10 for Beginners",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 270,
+    "rating": 4.0,
+    "reviews": 31,
+    "author": "Omar Haddad",
+    "publishedAt": "2024-08-16",
+    "tags": [
+      "owasp",
+      "web security",
+      "vulnerabilities"
+    ],
+    "summary": "The most common web application risks, each with a small example and its fix. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 96,
+    "title": "Design Systems: A Practical Guide",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 9,
+    "rating": 4.3,
+    "reviews": 93,
+    "author": "Lena Fischer",
+    "publishedAt": "2026-06-18",
+    "tags": [
+      "design systems",
+      "components",
+      "tokens"
+    ],
+    "summary": "Turn repeated decisions into tokens and components a whole team can reuse. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 97,
+    "title": "Responsible AI Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 255,
+    "rating": 3.9,
+    "reviews": 112,
+    "author": "Kavya Menon",
+    "publishedAt": "2025-05-16",
+    "tags": [
+      "ethics",
+      "bias",
+      "fairness"
+    ],
+    "summary": "Spot unfair outcomes, document a model honestly and decide when not to use one. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 98,
+    "title": "Getting Started with Cohort Analysis",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 14,
+    "rating": 4.4,
+    "reviews": 75,
+    "author": "Chloe Martin",
+    "publishedAt": "2024-03-29",
+    "tags": [
+      "retention",
+      "cohorts",
+      "sql"
+    ],
+    "summary": "Group users by the month they joined and see who keeps coming back. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 99,
+    "title": "Getting Started with Web Accessibility for Developers",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 25,
+    "rating": 4.5,
+    "reviews": 195,
+    "author": "Tanvi Shah",
+    "publishedAt": "2023-05-31",
+    "tags": [
+      "accessibility",
+      "html",
+      "aria"
+    ],
+    "summary": "Semantic HTML, focus order, labels and when to reach for ARIA. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 100,
+    "title": "Computer Vision Basics: The Essentials",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 200,
+    "rating": 4.1,
+    "reviews": 209,
+    "author": "Grace Mensah",
+    "publishedAt": "2023-01-29",
+    "tags": [
+      "computer vision",
+      "images",
+      "opencv"
+    ],
+    "summary": "Load, resize and label images, then train a model to tell classes apart. Short videos, each with a practice file."
+  },
+  {
+    "id": 101,
+    "title": "Usability Testing in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 4.0,
+    "reviews": 61,
+    "author": "Kavya Menon",
+    "publishedAt": "2024-08-13",
+    "tags": [
+      "usability",
+      "testing",
+      "research"
+    ],
+    "summary": "Plan tasks, watch people use a design and turn what you see into fixes. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 102,
+    "title": "Project: A model report card",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 480,
+    "rating": 4.4,
+    "reviews": 50,
+    "author": "Sana Qureshi",
+    "publishedAt": "2024-01-09",
+    "tags": [
+      "metrics",
+      "precision and recall",
+      "validation"
+    ],
+    "summary": "Accuracy, precision, recall and cross-validation, and why one number is never enough. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 103,
+    "title": "Your First Steps in Google Sheets Formulas",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 450,
+    "rating": 4.1,
+    "reviews": 60,
+    "author": "Mateo Garcia",
+    "publishedAt": "2023-05-03",
+    "tags": [
+      "google sheets",
+      "formulas",
+      "spreadsheets"
+    ],
+    "summary": "XLOOKUP, FILTER, QUERY and ARRAYFORMULA for sheets that update themselves. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 104,
+    "title": "Your First Steps in Object Storage with S3",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 210,
+    "rating": 4.1,
+    "reviews": 333,
+    "author": "Samuel Boateng",
+    "publishedAt": "2025-04-29",
+    "tags": [
+      "aws",
+      "s3",
+      "storage"
+    ],
+    "summary": "Buckets, permissions, versioning and sharing files safely with signed links. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 105,
+    "title": "Accessible Design Workshop",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 150,
+    "rating": 4.5,
+    "reviews": 30,
+    "author": "Lena Fischer",
+    "publishedAt": "2025-01-14",
+    "tags": [
+      "accessibility",
+      "inclusive design",
+      "wcag"
+    ],
+    "summary": "Design for keyboards, screen readers, low vision and slow connections from the start. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 106,
+    "title": "A/B Testing: Beyond the Basics",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 120,
+    "rating": 4.0,
+    "reviews": 475,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2026-11-24",
+    "tags": [
+      "experiments",
+      "statistics",
+      "a/b testing"
+    ],
+    "summary": "Plan a test, choose a sample size and decide whether a difference is real or just noise. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 107,
+    "title": "A Visual Guide to JavaScript Promises",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 85,
+    "rating": 4.1,
+    "reviews": 35,
+    "author": "Omar Haddad",
+    "publishedAt": "2023-02-14",
+    "tags": [
+      "javascript",
+      "async",
+      "promises"
+    ],
+    "summary": "Promises, async and await, and handling errors without callbacks inside callbacks. Short videos, each with a practice file."
+  },
+  {
+    "id": 108,
+    "title": "Hands-on GitHub Actions: Build a test-and-deploy pipeline",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 600,
+    "rating": 4.5,
+    "reviews": 193,
+    "author": "Arjun Nair",
+    "publishedAt": "2025-04-03",
+    "tags": [
+      "ci/cd",
+      "github actions",
+      "automation"
+    ],
+    "summary": "Run tests on every push and deploy automatically when the main branch changes. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 109,
+    "title": "React Hooks in 20 Minutes",
+    "category": "Development",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 50,
+    "rating": 4.7,
+    "reviews": 12,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2025-08-27",
+    "tags": [
+      "react",
+      "hooks",
+      "state"
+    ],
+    "summary": "State, effects and custom hooks, and the rules that keep components predictable. Short videos, each with a practice file."
+  },
+  {
+    "id": 110,
+    "title": "Hands-on Linux Permissions: Build a locked-down shared folder",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 570,
+    "rating": 4.2,
+    "reviews": 733,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2025-05-01",
+    "tags": [
+      "linux",
+      "permissions",
+      "hardening"
+    ],
+    "summary": "Users, groups and file modes, and the permission mistakes attackers look for. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 111,
+    "title": "Advanced Secure Code Review",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 360,
+    "rating": 4.8,
+    "reviews": 118,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2023-01-18",
+    "tags": [
+      "code review",
+      "secure coding",
+      "vulnerabilities"
+    ],
+    "summary": "Read code like an attacker: injection, broken access checks and leaked secrets. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 112,
+    "title": "A Visual Guide to Phishing Awareness",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 165,
+    "rating": 4.5,
+    "reviews": 62,
+    "author": "Omar Haddad",
+    "publishedAt": "2025-03-03",
+    "tags": [
+      "phishing",
+      "email",
+      "social engineering"
+    ],
+    "summary": "Recognise fake emails, links and pages before you click or type anything. Short videos, each with a practice file."
+  },
+  {
+    "id": 113,
+    "title": "Project: An accessible colour palette",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 210,
+    "rating": 4.3,
+    "reviews": 121,
+    "author": "Ishaan Malhotra",
+    "publishedAt": "2026-04-18",
+    "tags": [
+      "colour",
+      "contrast",
+      "accessibility"
+    ],
+    "summary": "Pick colours that work together and pass contrast checks for every text size. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 114,
+    "title": "HTTP Security Headers in 20 Minutes",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 205,
+    "rating": 3.8,
+    "reviews": 80,
+    "author": "Daniel Okafor",
+    "publishedAt": "2025-05-13",
+    "tags": [
+      "headers",
+      "web security",
+      "csp"
+    ],
+    "summary": "Content-Security-Policy, HSTS and other headers that close whole classes of attacks. Short videos, each with a practice file."
+  },
+  {
+    "id": 115,
+    "title": "Getting Started with Cloud Identity and Access",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 23,
+    "rating": 4.6,
+    "reviews": 525,
+    "author": "Grace Mensah",
+    "publishedAt": "2026-03-29",
+    "tags": [
+      "iam",
+      "cloud",
+      "least privilege"
+    ],
+    "summary": "Users, roles and policies that give everyone exactly the access they need. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 116,
+    "title": "Figma Auto Layout for Beginners",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 10,
+    "rating": 4.8,
+    "reviews": 35,
+    "author": "Tanvi Shah",
+    "publishedAt": "2026-07-20",
+    "tags": [
+      "figma",
+      "auto layout",
+      "components"
+    ],
+    "summary": "Frames that grow and shrink with their content, so designs stay neat when text changes. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 117,
+    "title": "Getting Started with KPI Design",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 12,
+    "rating": 4.0,
+    "reviews": 749,
+    "author": "Meera Pillai",
+    "publishedAt": "2025-09-13",
+    "tags": [
+      "kpis",
+      "metrics",
+      "dashboards"
+    ],
+    "summary": "Pick measures that match goals, define them exactly and avoid numbers that mislead. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 118,
+    "title": "Hands-on Cloud Identity and Access: Build least-privilege roles for a team",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 570,
+    "rating": 5.0,
+    "reviews": 314,
+    "author": "Vikram Rao",
+    "publishedAt": "2025-05-02",
+    "tags": [
+      "iam",
+      "cloud",
+      "least privilege"
+    ],
+    "summary": "Users, roles and policies that give everyone exactly the access they need. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 119,
+    "title": "Incident Response in 45 Minutes",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 80,
+    "rating": 4.1,
+    "reviews": 960,
+    "author": "Samuel Boateng",
+    "publishedAt": "2023-10-31",
+    "tags": [
+      "incident response",
+      "logs",
+      "forensics"
+    ],
+    "summary": "What to do in the first hour of a breach: contain, collect evidence and communicate. Short videos, each with a practice file."
+  },
+  {
+    "id": 120,
+    "title": "Git Branching: Beyond the Basics",
+    "category": "Development",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 270,
+    "rating": 4.8,
+    "reviews": 133,
+    "author": "Mateo Garcia",
+    "publishedAt": "2026-09-05",
+    "tags": [
+      "git",
+      "branches",
+      "version control"
+    ],
+    "summary": "Branches, merges, rebases and fixing the conflicts that happen along the way. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 121,
+    "title": "Hands-on CSS Grid Layout: Build a magazine-style page",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 150,
+    "rating": 4.5,
+    "reviews": 127,
+    "author": "Samuel Boateng",
+    "publishedAt": "2025-09-13",
+    "tags": [
+      "css",
+      "grid",
+      "layout"
+    ],
+    "summary": "Rows, columns and areas for layouts that adapt to every screen size. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 122,
+    "title": "Advanced SQL Joins",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 140,
+    "rating": 4.6,
+    "reviews": 880,
+    "author": "Zoya Khan",
+    "publishedAt": "2023-08-01",
+    "tags": [
+      "sql",
+      "joins",
+      "databases"
+    ],
+    "summary": "Inner, left and full joins on a small library database, and the mistakes that double your row counts. Short videos, each with a practice file."
+  },
+  {
+    "id": 123,
+    "title": "Testing with Vitest in Practice: Live Workshop",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 180,
+    "rating": 5.0,
+    "reviews": 150,
+    "author": "Rohan Deshpande",
+    "publishedAt": "2025-02-11",
+    "tags": [
+      "testing",
+      "javascript",
+      "vitest"
+    ],
+    "summary": "Unit tests, mocks and coverage, and how to write tests that survive refactoring. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 124,
+    "title": "A Visual Guide to AWS EC2 Basics",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 170,
+    "rating": 4.3,
+    "reviews": 269,
+    "author": "Kiran Reddy",
+    "publishedAt": "2023-06-21",
+    "tags": [
+      "aws",
+      "ec2",
+      "virtual machines"
+    ],
+    "summary": "Launch, connect to and secure a virtual server, then stop it before it costs money. Short videos, each with a practice file."
+  },
+  {
+    "id": 125,
+    "title": "Logs and Monitoring Explained",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 20,
+    "rating": null,
+    "reviews": 0,
+    "author": "Kavya Menon",
+    "publishedAt": "2023-09-29",
+    "tags": [
+      "monitoring",
+      "logs",
+      "alerts"
+    ],
+    "summary": "Collect logs, chart response times and get an alert before users notice a problem. Short videos, each with a practice file."
+  },
+  {
+    "id": 126,
+    "title": "SQL for Developers: The Essentials",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 140,
+    "rating": 4.7,
+    "reviews": 352,
+    "author": "Kavya Menon",
+    "publishedAt": "2025-05-10",
+    "tags": [
+      "sql",
+      "databases",
+      "postgresql"
+    ],
+    "summary": "Tables, keys, indexes and queries that a web app actually needs. Short videos, each with a practice file."
+  },
+  {
+    "id": 127,
+    "title": "Interactive Prototypes in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": null,
+    "reviews": 0,
+    "author": "Samuel Boateng",
+    "publishedAt": "2025-05-21",
+    "tags": [
+      "prototyping",
+      "figma",
+      "interactions"
+    ],
+    "summary": "Link screens, add transitions and test ideas with people before code exists. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 128,
+    "title": "Hands-on Retrieval-Augmented Generation: Build a question-answering bot for your notes",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 150,
+    "rating": 5.0,
+    "reviews": 1197,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2023-03-10",
+    "tags": [
+      "rag",
+      "llms",
+      "vector search"
+    ],
+    "summary": "Let a language model answer from your own documents, with sources it can point to. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 129,
+    "title": "Your First Steps in TypeScript Generics",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 3.6,
+    "reviews": 23,
+    "author": "Tanvi Shah",
+    "publishedAt": "2024-08-13",
+    "tags": [
+      "typescript",
+      "generics",
+      "types"
+    ],
+    "summary": "Write functions and components that work with many types and still catch mistakes. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 130,
+    "title": "Advanced Terraform",
+    "category": "Cloud",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 26,
+    "rating": null,
+    "reviews": 0,
+    "author": "Zoya Khan",
+    "publishedAt": "2025-04-30",
+    "tags": [
+      "terraform",
+      "infrastructure as code",
+      "automation"
+    ],
+    "summary": "Describe servers, networks and storage as code, then create and destroy them safely. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 131,
+    "title": "Your First Steps in Excel Pivot Tables",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 18,
+    "rating": 4.2,
+    "reviews": 286,
+    "author": "Aditya Kulkarni",
+    "publishedAt": "2026-11-09",
+    "tags": [
+      "excel",
+      "pivot tables",
+      "spreadsheets"
+    ],
+    "summary": "Group, filter and summarise thousands of rows in a few clicks, then refresh when the data changes. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 132,
+    "title": "Threat Modelling: The Essentials",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 110,
+    "rating": 4.5,
+    "reviews": 1075,
+    "author": "Meera Pillai",
+    "publishedAt": "2025-06-12",
+    "tags": [
+      "threat modelling",
+      "risk",
+      "design"
+    ],
+    "summary": "Map what you are protecting, who might attack it and which fixes matter most. Short videos, each with a practice file."
+  },
+  {
+    "id": 133,
+    "title": "Data Storytelling in Plain Words",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 16,
+    "rating": 4.1,
+    "reviews": 32,
+    "author": "Rohan Deshpande",
+    "publishedAt": "2024-08-21",
+    "tags": [
+      "charts",
+      "visualisation",
+      "presentations"
+    ],
+    "summary": "Choose the right chart, cut the clutter and lead people to the point in one slide. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 134,
+    "title": "Build a clickable onboarding flow",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 570,
+    "rating": 4.2,
+    "reviews": 27,
+    "author": "Aditya Kulkarni",
+    "publishedAt": "2026-04-09",
+    "tags": [
+      "prototyping",
+      "figma",
+      "interactions"
+    ],
+    "summary": "Link screens, add transitions and test ideas with people before code exists. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 135,
+    "title": "Project: A security checklist for a web app",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 300,
+    "rating": 4.9,
+    "reviews": 312,
+    "author": "Kavya Menon",
+    "publishedAt": "2026-02-09",
+    "tags": [
+      "owasp",
+      "web security",
+      "vulnerabilities"
+    ],
+    "summary": "The most common web application risks, each with a small example and its fix. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 136,
+    "title": "OWASP Top 10: A Practical Guide",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 34,
+    "rating": 4.2,
+    "reviews": 70,
+    "author": "Mateo Garcia",
+    "publishedAt": "2023-03-09",
+    "tags": [
+      "owasp",
+      "web security",
+      "vulnerabilities"
+    ],
+    "summary": "The most common web application risks, each with a small example and its fix. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 137,
+    "title": "Threat Modelling Workshop",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 300,
+    "rating": null,
+    "reviews": 0,
+    "author": "Ananya Iyer",
+    "publishedAt": "2024-01-26",
+    "tags": [
+      "threat modelling",
+      "risk",
+      "design"
+    ],
+    "summary": "Map what you are protecting, who might attack it and which fixes matter most. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 138,
+    "title": "Time Series Forecasting Clinic: Questions and Answers",
+    "category": "AI",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 225,
+    "rating": 4.5,
+    "reviews": 162,
+    "author": "Ishaan Malhotra",
+    "publishedAt": "2024-08-21",
+    "tags": [
+      "forecasting",
+      "time series",
+      "python"
+    ],
+    "summary": "Trends, seasons and simple forecasting models, checked against what really happened. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 139,
+    "title": "GitHub Actions Workshop",
+    "category": "Cloud",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 90,
+    "rating": 4.3,
+    "reviews": 3149,
+    "author": "Neha Joshi",
+    "publishedAt": "2023-12-14",
+    "tags": [
+      "ci/cd",
+      "github actions",
+      "automation"
+    ],
+    "summary": "Run tests on every push and deploy automatically when the main branch changes. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 140,
+    "title": "Getting Started with SQL Window Functions",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 23,
+    "rating": 4.5,
+    "reviews": 227,
+    "author": "Kabir Anand",
+    "publishedAt": "2025-03-04",
+    "tags": [
+      "sql",
+      "window functions",
+      "ranking"
+    ],
+    "summary": "Running totals, rankings and month-on-month change with OVER and PARTITION BY. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 141,
+    "title": "User Interviews Explained",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 40,
+    "rating": 4.2,
+    "reviews": 212,
+    "author": "Siddharth Jain",
+    "publishedAt": "2024-07-16",
+    "tags": [
+      "research",
+      "interviews",
+      "users"
+    ],
+    "summary": "Ask questions that get honest stories instead of polite opinions. Short videos, each with a practice file."
+  },
+  {
+    "id": 142,
+    "title": "Incident Response Clinic: Questions and Answers",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 300,
+    "rating": 4.8,
+    "reviews": 517,
+    "author": "Siddharth Jain",
+    "publishedAt": "2023-10-30",
+    "tags": [
+      "incident response",
+      "logs",
+      "forensics"
+    ],
+    "summary": "What to do in the first hour of a breach: contain, collect evidence and communicate. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 143,
+    "title": "Statistics for Analysts Workshop",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 225,
+    "rating": 4.8,
+    "reviews": 35,
+    "author": "Lena Fischer",
+    "publishedAt": "2023-03-08",
+    "tags": [
+      "statistics",
+      "confidence intervals",
+      "hypothesis tests"
+    ],
+    "summary": "Averages, spread, confidence intervals and p-values, explained with everyday examples. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 144,
+    "title": "Mobile Navigation Patterns for Beginners",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 33,
+    "rating": 4.7,
+    "reviews": 814,
+    "author": "Nisha Thomas",
+    "publishedAt": "2023-12-06",
+    "tags": [
+      "mobile",
+      "navigation",
+      "ux"
+    ],
+    "summary": "Tab bars, menus and gestures, and how to choose between them for small screens. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 145,
+    "title": "Hands-on Time Series Forecasting: Build a weekly demand forecast",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 300,
+    "rating": 3.9,
+    "reviews": 260,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2026-06-01",
+    "tags": [
+      "forecasting",
+      "time series",
+      "python"
+    ],
+    "summary": "Trends, seasons and simple forecasting models, checked against what really happened. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 146,
+    "title": "Linear Regression Clinic: Questions and Answers",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 285,
+    "rating": 4.2,
+    "reviews": 397,
+    "author": "Priya Raman",
+    "publishedAt": "2023-05-19",
+    "tags": [
+      "regression",
+      "statistics",
+      "python"
+    ],
+    "summary": "Fit a line, read the coefficients and check whether the model can be trusted. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 147,
+    "title": "Hands-on Linux Server Admin: Build a hardened Linux server",
+    "category": "Cloud",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 600,
+    "rating": 4.7,
+    "reviews": 268,
+    "author": "Siddharth Jain",
+    "publishedAt": "2024-08-22",
+    "tags": [
+      "linux",
+      "ssh",
+      "servers"
+    ],
+    "summary": "Users, permissions, services and updates on a fresh server over SSH. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 148,
+    "title": "Design Systems Clinic: Questions and Answers",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 225,
+    "rating": 4.2,
+    "reviews": 111,
+    "author": "Ishaan Malhotra",
+    "publishedAt": "2024-01-20",
+    "tags": [
+      "design systems",
+      "components",
+      "tokens"
+    ],
+    "summary": "Turn repeated decisions into tokens and components a whole team can reuse. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 149,
+    "title": "User Interviews: Beyond the Basics",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 165,
+    "rating": 4.1,
+    "reviews": 47,
+    "author": "Vikram Rao",
+    "publishedAt": "2024-10-30",
+    "tags": [
+      "research",
+      "interviews",
+      "users"
+    ],
+    "summary": "Ask questions that get honest stories instead of polite opinions. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 150,
+    "title": "Prompt Writing Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 285,
+    "rating": 5.0,
+    "reviews": 126,
+    "author": "Ishaan Malhotra",
+    "publishedAt": "2024-08-16",
+    "tags": [
+      "prompts",
+      "llms",
+      "chatbots"
+    ],
+    "summary": "Write prompts that give steady, checkable answers: roles, examples, formats and limits. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 151,
+    "title": "Your First Steps in Power BI Dashboards",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 180,
+    "rating": 4.8,
+    "reviews": 41,
+    "author": "Hana Sato",
+    "publishedAt": "2024-07-02",
+    "tags": [
+      "power bi",
+      "dashboards",
+      "dax"
+    ],
+    "summary": "Import data, build a model, write your first DAX measures and share a dashboard. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 152,
+    "title": "Cloud Cost Control for Beginners",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.1,
+    "reviews": 113,
+    "author": "Kabir Anand",
+    "publishedAt": "2023-10-20",
+    "tags": [
+      "costs",
+      "budgets",
+      "cloud"
+    ],
+    "summary": "Read a cloud bill, set budgets and switch off what nobody uses. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 153,
+    "title": "Your First Steps in GraphQL Basics",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 21,
+    "rating": 4.2,
+    "reviews": 204,
+    "author": "Samuel Boateng",
+    "publishedAt": "2026-02-25",
+    "tags": [
+      "graphql",
+      "apis",
+      "schemas"
+    ],
+    "summary": "Schemas, queries and resolvers, and when GraphQL beats REST (and when it does not). A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 154,
+    "title": "Power BI Dashboards Explained",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 120,
+    "rating": 3.7,
+    "reviews": 181,
+    "author": "Meera Pillai",
+    "publishedAt": "2025-05-29",
+    "tags": [
+      "power bi",
+      "dashboards",
+      "dax"
+    ],
+    "summary": "Import data, build a model, write your first DAX measures and share a dashboard. Short videos, each with a practice file."
+  },
+  {
+    "id": 155,
+    "title": "Your First Steps in SQL Joins",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 180,
+    "rating": 4.0,
+    "reviews": 175,
+    "author": "Neha Joshi",
+    "publishedAt": "2026-09-16",
+    "tags": [
+      "sql",
+      "joins",
+      "databases"
+    ],
+    "summary": "Inner, left and full joins on a small library database, and the mistakes that double your row counts. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 156,
+    "title": "Hands-on Threat Modelling: Build a threat model for a payments page",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 240,
+    "rating": 5.0,
+    "reviews": 123,
+    "author": "Sana Qureshi",
+    "publishedAt": "2025-07-26",
+    "tags": [
+      "threat modelling",
+      "risk",
+      "design"
+    ],
+    "summary": "Map what you are protecting, who might attack it and which fixes matter most. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 157,
+    "title": "Hands-on Data Cleaning with pandas: Build a tidy survey dataset",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 600,
+    "rating": 4.7,
+    "reviews": 135,
+    "author": "Kavya Menon",
+    "publishedAt": "2024-09-04",
+    "tags": [
+      "python",
+      "pandas",
+      "data cleaning"
+    ],
+    "summary": "Find and fix missing values, duplicates, wrong types and messy text in a survey file. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 158,
+    "title": "Project: A tested shopping cart",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 540,
+    "rating": 4.1,
+    "reviews": 125,
+    "author": "Daniel Okafor",
+    "publishedAt": "2023-04-15",
+    "tags": [
+      "testing",
+      "javascript",
+      "vitest"
+    ],
+    "summary": "Unit tests, mocks and coverage, and how to write tests that survive refactoring. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 159,
+    "title": "Interactive Prototypes: A Practical Guide",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 16,
+    "rating": 4.5,
+    "reviews": 89,
+    "author": "Kabir Anand",
+    "publishedAt": "2026-08-19",
+    "tags": [
+      "prototyping",
+      "figma",
+      "interactions"
+    ],
+    "summary": "Link screens, add transitions and test ideas with people before code exists. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 160,
+    "title": "Project: A static website on S3",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 210,
+    "rating": 4.1,
+    "reviews": 234,
+    "author": "Daniel Okafor",
+    "publishedAt": "2025-02-13",
+    "tags": [
+      "aws",
+      "s3",
+      "storage"
+    ],
+    "summary": "Buckets, permissions, versioning and sharing files safely with signed links. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 161,
+    "title": "HTTP Security Headers: A Practical Guide",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 31,
+    "rating": 3.9,
+    "reviews": 202,
+    "author": "Kiran Reddy",
+    "publishedAt": "2024-05-25",
+    "tags": [
+      "headers",
+      "web security",
+      "csp"
+    ],
+    "summary": "Content-Security-Policy, HSTS and other headers that close whole classes of attacks. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 162,
+    "title": "Build a containerised web app",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 180,
+    "rating": 4.7,
+    "reviews": 46,
+    "author": "Kiran Reddy",
+    "publishedAt": "2026-09-16",
+    "tags": [
+      "docker",
+      "containers",
+      "images"
+    ],
+    "summary": "Write a Dockerfile, build small images and run several containers together. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 163,
+    "title": "Cloud Cost Control Explained",
+    "category": "Cloud",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 215,
+    "rating": 4.4,
+    "reviews": 409,
+    "author": "Grace Mensah",
+    "publishedAt": "2023-07-24",
+    "tags": [
+      "costs",
+      "budgets",
+      "cloud"
+    ],
+    "summary": "Read a cloud bill, set budgets and switch off what nobody uses. Short videos, each with a practice file."
+  },
+  {
+    "id": 164,
+    "title": "Hands-on Text Classification: Build a review sentiment tagger",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 120,
+    "rating": 5.0,
+    "reviews": 591,
+    "author": "Mateo Garcia",
+    "publishedAt": "2024-11-17",
+    "tags": [
+      "nlp",
+      "text",
+      "classification"
+    ],
+    "summary": "Clean text, turn it into features and sort reviews into positive and negative. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 165,
+    "title": "Getting Started with DNS and Domains",
+    "category": "Cloud",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 23,
+    "rating": 4.1,
+    "reviews": 113,
+    "author": "Omar Haddad",
+    "publishedAt": "2023-06-09",
+    "tags": [
+      "dns",
+      "domains",
+      "https"
+    ],
+    "summary": "How names become addresses, what each record type does and how to move a domain. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 166,
+    "title": "Recommender Systems Explained",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 90,
+    "rating": 4.1,
+    "reviews": 72,
+    "author": "Siddharth Jain",
+    "publishedAt": "2024-05-16",
+    "tags": [
+      "recommendations",
+      "collaborative filtering",
+      "python"
+    ],
+    "summary": "Suggest items from what similar people liked, and test whether the suggestions help. Short videos, each with a practice file."
+  },
+  {
+    "id": 167,
+    "title": "Google Sheets Formulas Workshop",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 180,
+    "rating": 4.5,
+    "reviews": 59,
+    "author": "Daniel Okafor",
+    "publishedAt": "2023-03-15",
+    "tags": [
+      "google sheets",
+      "formulas",
+      "spreadsheets"
+    ],
+    "summary": "XLOOKUP, FILTER, QUERY and ARRAYFORMULA for sheets that update themselves. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 168,
+    "title": "Getting Started with Threat Modelling",
+    "category": "Security",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 24,
+    "rating": 4.7,
+    "reviews": 260,
+    "author": "Meera Pillai",
+    "publishedAt": "2025-10-12",
+    "tags": [
+      "threat modelling",
+      "risk",
+      "design"
+    ],
+    "summary": "Map what you are protecting, who might attack it and which fixes matter most. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 169,
+    "title": "Getting Started with Serverless Functions",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 12,
+    "rating": 5.0,
+    "reviews": 139,
+    "author": "Arjun Nair",
+    "publishedAt": "2025-11-14",
+    "tags": [
+      "serverless",
+      "lambda",
+      "apis"
+    ],
+    "summary": "Run code without a server to manage, triggered by requests, files and schedules. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 170,
+    "title": "Kubernetes Fundamentals for Beginners",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 20,
+    "rating": 4.1,
+    "reviews": 384,
+    "author": "Samuel Boateng",
+    "publishedAt": "2024-02-23",
+    "tags": [
+      "kubernetes",
+      "containers",
+      "deployments"
+    ],
+    "summary": "Pods, deployments and services, and what Kubernetes does when something crashes. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 171,
+    "title": "Node.js Streams in 30 Minutes",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 30,
+    "rating": 4.9,
+    "reviews": 423,
+    "author": "Lena Fischer",
+    "publishedAt": "2024-03-06",
+    "tags": [
+      "node.js",
+      "streams",
+      "files"
+    ],
+    "summary": "Read and transform big files piece by piece without running out of memory. Short videos, each with a practice file."
+  },
+  {
+    "id": 172,
+    "title": "Logs and Monitoring Cheat Sheet",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 12,
+    "rating": 3.9,
+    "reviews": 62,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2026-08-31",
+    "tags": [
+      "monitoring",
+      "logs",
+      "alerts"
+    ],
+    "summary": "Collect logs, chart response times and get an alert before users notice a problem. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 173,
+    "title": "Network Scanning with Nmap in 15 Minutes",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 75,
+    "rating": 3.8,
+    "reviews": 918,
+    "author": "Nisha Thomas",
+    "publishedAt": "2024-02-25",
+    "tags": [
+      "nmap",
+      "networks",
+      "scanning"
+    ],
+    "summary": "Find open ports and services on machines you are allowed to test. Short videos, each with a practice file."
+  },
+  {
+    "id": 174,
+    "title": "Your First Steps in Figma Auto Layout",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 240,
+    "rating": 3.7,
+    "reviews": 734,
+    "author": "Omar Haddad",
+    "publishedAt": "2025-11-09",
+    "tags": [
+      "figma",
+      "auto layout",
+      "components"
+    ],
+    "summary": "Frames that grow and shrink with their content, so designs stay neat when text changes. Short videos, each with a practice file."
+  },
+  {
+    "id": 175,
+    "title": "Statistics for Analysts: A Practical Guide",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 8,
+    "rating": 4.6,
+    "reviews": 26,
+    "author": "Kabir Anand",
+    "publishedAt": "2024-10-18",
+    "tags": [
+      "statistics",
+      "confidence intervals",
+      "hypothesis tests"
+    ],
+    "summary": "Averages, spread, confidence intervals and p-values, explained with everyday examples. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 176,
+    "title": "Your First Steps in Computer Vision Basics",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 390,
+    "rating": 4.6,
+    "reviews": 204,
+    "author": "Tanvi Shah",
+    "publishedAt": "2026-03-03",
+    "tags": [
+      "computer vision",
+      "images",
+      "opencv"
+    ],
+    "summary": "Load, resize and label images, then train a model to tell classes apart. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 177,
+    "title": "REST APIs with Express in Plain Words",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 22,
+    "rating": 4.3,
+    "reviews": 3199,
+    "author": "Priya Raman",
+    "publishedAt": "2026-01-01",
+    "tags": [
+      "node.js",
+      "express",
+      "apis"
+    ],
+    "summary": "Routes, status codes, validation and JSON errors in a small Node.js server. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 178,
+    "title": "HTTP Security Headers Workshop",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 120,
+    "rating": 4.5,
+    "reviews": 70,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2024-04-20",
+    "tags": [
+      "headers",
+      "web security",
+      "csp"
+    ],
+    "summary": "Content-Security-Policy, HSTS and other headers that close whole classes of attacks. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 179,
+    "title": "Terraform in Practice: Live Workshop",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.4,
+    "reviews": 246,
+    "author": "Chloe Martin",
+    "publishedAt": "2023-05-05",
+    "tags": [
+      "terraform",
+      "infrastructure as code",
+      "automation"
+    ],
+    "summary": "Describe servers, networks and storage as code, then create and destroy them safely. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 180,
+    "title": "Incident Response: A Practical Guide",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 8,
+    "rating": 4.7,
+    "reviews": 292,
+    "author": "Siddharth Jain",
+    "publishedAt": "2026-03-06",
+    "tags": [
+      "incident response",
+      "logs",
+      "forensics"
+    ],
+    "summary": "What to do in the first hour of a breach: contain, collect evidence and communicate. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 181,
+    "title": "Your First Steps in Web Accessibility for Developers",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 135,
+    "rating": 3.8,
+    "reviews": 197,
+    "author": "Aditya Kulkarni",
+    "publishedAt": "2026-05-26",
+    "tags": [
+      "accessibility",
+      "html",
+      "aria"
+    ],
+    "summary": "Semantic HTML, focus order, labels and when to reach for ARIA. Short videos, each with a practice file."
+  },
+  {
+    "id": 182,
+    "title": "JavaScript Promises in Plain Words",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 30,
+    "rating": 4.4,
+    "reviews": 472,
+    "author": "Samuel Boateng",
+    "publishedAt": "2023-05-15",
+    "tags": [
+      "javascript",
+      "async",
+      "promises"
+    ],
+    "summary": "Promises, async and await, and handling errors without callbacks inside callbacks. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 183,
+    "title": "SQL Window Functions Clinic: Questions and Answers",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 150,
+    "rating": 4.4,
+    "reviews": 292,
+    "author": "Vikram Rao",
+    "publishedAt": "2023-10-08",
+    "tags": [
+      "sql",
+      "window functions",
+      "ranking"
+    ],
+    "summary": "Running totals, rankings and month-on-month change with OVER and PARTITION BY. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 184,
+    "title": "UX Writing: A Practical Guide",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Article",
+    "durationMinutes": 30,
+    "rating": 4.0,
+    "reviews": 1166,
+    "author": "Nisha Thomas",
+    "publishedAt": "2026-01-30",
+    "tags": [
+      "ux writing",
+      "microcopy",
+      "content"
+    ],
+    "summary": "Buttons, labels and error messages that tell people exactly what to do next. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 185,
+    "title": "Your First Steps in Statistics for Analysts",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 420,
+    "rating": 4.8,
+    "reviews": 2348,
+    "author": "Kiran Reddy",
+    "publishedAt": "2025-01-11",
+    "tags": [
+      "statistics",
+      "confidence intervals",
+      "hypothesis tests"
+    ],
+    "summary": "Averages, spread, confidence intervals and p-values, explained with everyday examples. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 186,
+    "title": "A Visual Guide to Password Storage",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 180,
+    "rating": 4.9,
+    "reviews": 601,
+    "author": "Priya Raman",
+    "publishedAt": "2023-08-10",
+    "tags": [
+      "passwords",
+      "hashing",
+      "bcrypt"
+    ],
+    "summary": "Hashing, salts and slow algorithms, and why passwords are never stored as text. Short videos, each with a practice file."
+  },
+  {
+    "id": 187,
+    "title": "A Visual Guide to Docker Containers",
+    "category": "Cloud",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 115,
+    "rating": 4.1,
+    "reviews": 425,
+    "author": "Daniel Okafor",
+    "publishedAt": "2024-02-20",
+    "tags": [
+      "docker",
+      "containers",
+      "images"
+    ],
+    "summary": "Write a Dockerfile, build small images and run several containers together. Short videos, each with a practice file."
+  },
+  {
+    "id": 188,
+    "title": "Cloud Identity and Access Explained",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 100,
+    "rating": 4.6,
+    "reviews": 651,
+    "author": "Tanvi Shah",
+    "publishedAt": "2025-08-08",
+    "tags": [
+      "iam",
+      "cloud",
+      "least privilege"
+    ],
+    "summary": "Users, roles and policies that give everyone exactly the access they need. Short videos, each with a practice file."
+  },
+  {
+    "id": 189,
+    "title": "Azure Fundamentals Clinic: Questions and Answers",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 180,
+    "rating": 3.9,
+    "reviews": 92,
+    "author": "Grace Mensah",
+    "publishedAt": "2024-12-11",
+    "tags": [
+      "azure",
+      "cloud",
+      "virtual networks"
+    ],
+    "summary": "The main Azure services, resource groups and how to keep a project tidy. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 190,
+    "title": "Usability Testing in 45 Minutes",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 35,
+    "rating": 4.2,
+    "reviews": 281,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2025-03-15",
+    "tags": [
+      "usability",
+      "testing",
+      "research"
+    ],
+    "summary": "Plan tasks, watch people use a design and turn what you see into fixes. Short videos, each with a practice file."
+  },
+  {
+    "id": 191,
+    "title": "Object Storage with S3 in Plain Words",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 32,
+    "rating": 3.7,
+    "reviews": 53,
+    "author": "Kabir Anand",
+    "publishedAt": "2024-05-01",
+    "tags": [
+      "aws",
+      "s3",
+      "storage"
+    ],
+    "summary": "Buckets, permissions, versioning and sharing files safely with signed links. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 192,
+    "title": "Getting Started with SQL for Developers",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 29,
+    "rating": 3.9,
+    "reviews": 63,
+    "author": "Grace Mensah",
+    "publishedAt": "2026-11-09",
+    "tags": [
+      "sql",
+      "databases",
+      "postgresql"
+    ],
+    "summary": "Tables, keys, indexes and queries that a web app actually needs. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 193,
+    "title": "Your First Steps in Linux Permissions",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.1,
+    "reviews": 814,
+    "author": "Omar Haddad",
+    "publishedAt": "2026-09-22",
+    "tags": [
+      "linux",
+      "permissions",
+      "hardening"
+    ],
+    "summary": "Users, groups and file modes, and the permission mistakes attackers look for. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 194,
+    "title": "Colour and Contrast Explained",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 145,
+    "rating": 4.1,
+    "reviews": 24,
+    "author": "Tanvi Shah",
+    "publishedAt": "2023-06-11",
+    "tags": [
+      "colour",
+      "contrast",
+      "accessibility"
+    ],
+    "summary": "Pick colours that work together and pass contrast checks for every text size. Short videos, each with a practice file."
+  },
+  {
+    "id": 195,
+    "title": "Your First Steps in Time Series Forecasting",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 95,
+    "rating": 4.8,
+    "reviews": 528,
+    "author": "Neha Joshi",
+    "publishedAt": "2025-05-14",
+    "tags": [
+      "forecasting",
+      "time series",
+      "python"
+    ],
+    "summary": "Trends, seasons and simple forecasting models, checked against what really happened. Short videos, each with a practice file."
+  },
+  {
+    "id": 196,
+    "title": "Project: A repeatable cloud setup",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 570,
+    "rating": 4.1,
+    "reviews": 168,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2023-01-28",
+    "tags": [
+      "terraform",
+      "infrastructure as code",
+      "automation"
+    ],
+    "summary": "Describe servers, networks and storage as code, then create and destroy them safely. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 197,
+    "title": "Your First Steps in Cryptography Basics",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 360,
+    "rating": 4.3,
+    "reviews": 74,
+    "author": "Hana Sato",
+    "publishedAt": "2023-06-12",
+    "tags": [
+      "cryptography",
+      "encryption",
+      "tls"
+    ],
+    "summary": "Symmetric and public-key encryption, signatures and what TLS does for you. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 198,
+    "title": "Mobile Navigation Patterns in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 165,
+    "rating": 4.3,
+    "reviews": 162,
+    "author": "Meera Pillai",
+    "publishedAt": "2024-05-05",
+    "tags": [
+      "mobile",
+      "navigation",
+      "ux"
+    ],
+    "summary": "Tab bars, menus and gestures, and how to choose between them for small screens. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 199,
+    "title": "GitHub Actions in 20 Minutes",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 105,
+    "rating": 4.1,
+    "reviews": 115,
+    "author": "Aditya Kulkarni",
+    "publishedAt": "2026-11-13",
+    "tags": [
+      "ci/cd",
+      "github actions",
+      "automation"
+    ],
+    "summary": "Run tests on every push and deploy automatically when the main branch changes. Short videos, each with a practice file."
+  },
+  {
+    "id": 200,
+    "title": "Wireframing Clinic: Questions and Answers",
+    "category": "Design",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.3,
+    "reviews": 671,
+    "author": "Zoya Khan",
+    "publishedAt": "2024-04-03",
+    "tags": [
+      "wireframes",
+      "layout",
+      "ux"
+    ],
+    "summary": "Sketch layouts quickly, test the flow and change direction before anything is polished. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 201,
+    "title": "Prompt Writing: The Essentials",
+    "category": "AI",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 215,
+    "rating": 4.8,
+    "reviews": 61,
+    "author": "Zoya Khan",
+    "publishedAt": "2024-05-19",
+    "tags": [
+      "prompts",
+      "llms",
+      "chatbots"
+    ],
+    "summary": "Write prompts that give steady, checkable answers: roles, examples, formats and limits. Short videos, each with a practice file."
+  },
+  {
+    "id": 202,
+    "title": "Cohort Analysis Explained",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 180,
+    "rating": 4.4,
+    "reviews": 349,
+    "author": "Hana Sato",
+    "publishedAt": "2025-01-23",
+    "tags": [
+      "retention",
+      "cohorts",
+      "sql"
+    ],
+    "summary": "Group users by the month they joined and see who keeps coming back. Short videos, each with a practice file."
+  },
+  {
+    "id": 203,
+    "title": "CSS Grid Layout: The Essentials",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 195,
+    "rating": 5.0,
+    "reviews": 130,
+    "author": "Meera Pillai",
+    "publishedAt": "2025-03-10",
+    "tags": [
+      "css",
+      "grid",
+      "layout"
+    ],
+    "summary": "Rows, columns and areas for layouts that adapt to every screen size. Short videos, each with a practice file."
+  },
+  {
+    "id": 204,
+    "title": "Typography Basics in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 195,
+    "rating": null,
+    "reviews": 0,
+    "author": "Grace Mensah",
+    "publishedAt": "2023-11-21",
+    "tags": [
+      "typography",
+      "fonts",
+      "readability"
+    ],
+    "summary": "Choose fonts, sizes and line lengths that make long text easy to read. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 205,
+    "title": "Build a large CSV importer",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 510,
+    "rating": 4.4,
+    "reviews": 203,
+    "author": "Tanvi Shah",
+    "publishedAt": "2023-04-03",
+    "tags": [
+      "node.js",
+      "streams",
+      "files"
+    ],
+    "summary": "Read and transform big files piece by piece without running out of memory. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 206,
+    "title": "Burp Suite Basics: A Practical Guide",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 18,
+    "rating": 3.9,
+    "reviews": 602,
+    "author": "Lena Fischer",
+    "publishedAt": "2023-09-05",
+    "tags": [
+      "burp suite",
+      "web testing",
+      "proxies"
+    ],
+    "summary": "Intercept, change and replay requests to test a web app you are allowed to test. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 207,
+    "title": "Retrieval-Augmented Generation Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 90,
+    "rating": 4.4,
+    "reviews": 1091,
+    "author": "Omar Haddad",
+    "publishedAt": "2026-03-07",
+    "tags": [
+      "rag",
+      "llms",
+      "vector search"
+    ],
+    "summary": "Let a language model answer from your own documents, with sources it can point to. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 208,
+    "title": "Wireframing: A Practical Guide",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 19,
+    "rating": 4.8,
+    "reviews": 162,
+    "author": "Hana Sato",
+    "publishedAt": "2026-08-20",
+    "tags": [
+      "wireframes",
+      "layout",
+      "ux"
+    ],
+    "summary": "Sketch layouts quickly, test the flow and change direction before anything is polished. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 209,
+    "title": "Cloud Identity and Access in Practice: Live Workshop",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.7,
+    "reviews": 649,
+    "author": "Imran Siddiqui",
+    "publishedAt": "2025-01-25",
+    "tags": [
+      "iam",
+      "cloud",
+      "least privilege"
+    ],
+    "summary": "Users, roles and policies that give everyone exactly the access they need. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 210,
+    "title": "OWASP Top 10 Explained",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 185,
+    "rating": 4.6,
+    "reviews": 345,
+    "author": "Kiran Reddy",
+    "publishedAt": "2024-10-13",
+    "tags": [
+      "owasp",
+      "web security",
+      "vulnerabilities"
+    ],
+    "summary": "The most common web application risks, each with a small example and its fix. Short videos, each with a practice file."
+  },
+  {
+    "id": 211,
+    "title": "Project: A monthly expenses summary",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 300,
+    "rating": 4.6,
+    "reviews": 674,
+    "author": "Samuel Boateng",
+    "publishedAt": "2024-11-01",
+    "tags": [
+      "excel",
+      "pivot tables",
+      "spreadsheets"
+    ],
+    "summary": "Group, filter and summarise thousands of rows in a few clicks, then refresh when the data changes. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 212,
+    "title": "Power BI Dashboards: A Practical Guide",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 25,
+    "rating": 5.0,
+    "reviews": 279,
+    "author": "Arjun Nair",
+    "publishedAt": "2025-02-25",
+    "tags": [
+      "power bi",
+      "dashboards",
+      "dax"
+    ],
+    "summary": "Import data, build a model, write your first DAX measures and share a dashboard. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 213,
+    "title": "Icon Design in Practice: Live Workshop",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 225,
+    "rating": 3.8,
+    "reviews": 497,
+    "author": "Lena Fischer",
+    "publishedAt": "2026-04-12",
+    "tags": [
+      "icons",
+      "illustration",
+      "visual design"
+    ],
+    "summary": "Draw clear icons on a grid, with consistent strokes, corners and weight. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 214,
+    "title": "Phishing Awareness for Beginners",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 285,
+    "rating": 4.5,
+    "reviews": 164,
+    "author": "Mateo Garcia",
+    "publishedAt": "2026-11-13",
+    "tags": [
+      "phishing",
+      "email",
+      "social engineering"
+    ],
+    "summary": "Recognise fake emails, links and pages before you click or type anything. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 215,
+    "title": "Project: A five-person usability test",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 480,
+    "rating": 4.1,
+    "reviews": 144,
+    "author": "Zoya Khan",
+    "publishedAt": "2023-05-03",
+    "tags": [
+      "usability",
+      "testing",
+      "research"
+    ],
+    "summary": "Plan tasks, watch people use a design and turn what you see into fixes. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 216,
+    "title": "Embeddings and Semantic Search in Practice: Live Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.2,
+    "reviews": 21,
+    "author": "Zoya Khan",
+    "publishedAt": "2025-12-16",
+    "tags": [
+      "embeddings",
+      "vector search",
+      "llms"
+    ],
+    "summary": "Turn text into vectors and find the closest matches, even when the words differ. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 217,
+    "title": "A Visual Guide to DNS and Domains",
+    "category": "Cloud",
+    "level": "Intermediate",
+    "format": "Video",
+    "durationMinutes": 20,
+    "rating": 4.1,
+    "reviews": 317,
+    "author": "Siddharth Jain",
+    "publishedAt": "2024-06-01",
+    "tags": [
+      "dns",
+      "domains",
+      "https"
+    ],
+    "summary": "How names become addresses, what each record type does and how to move a domain. Short videos, each with a practice file."
+  },
+  {
+    "id": 218,
+    "title": "Build a labelled image set",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 120,
+    "rating": 3.9,
+    "reviews": 31,
+    "author": "Vikram Rao",
+    "publishedAt": "2026-07-09",
+    "tags": [
+      "datasets",
+      "labelling",
+      "quality"
+    ],
+    "summary": "Write clear labelling rules, measure agreement between labellers and fix noisy labels. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 219,
+    "title": "Data Storytelling in 15 Minutes",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 40,
+    "rating": 4.2,
+    "reviews": 14,
+    "author": "Neha Joshi",
+    "publishedAt": "2026-11-16",
+    "tags": [
+      "charts",
+      "visualisation",
+      "presentations"
+    ],
+    "summary": "Choose the right chart, cut the clutter and lead people to the point in one slide. Short videos, each with a practice file."
+  },
+  {
+    "id": 220,
+    "title": "CSS Grid Layout: A Practical Guide",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 22,
+    "rating": 4.3,
+    "reviews": 23,
+    "author": "Aditya Kulkarni",
+    "publishedAt": "2023-10-12",
+    "tags": [
+      "css",
+      "grid",
+      "layout"
+    ],
+    "summary": "Rows, columns and areas for layouts that adapt to every screen size. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 221,
+    "title": "Burp Suite Basics in 20 Minutes",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 205,
+    "rating": 4.2,
+    "reviews": 66,
+    "author": "Rohan Deshpande",
+    "publishedAt": "2024-02-20",
+    "tags": [
+      "burp suite",
+      "web testing",
+      "proxies"
+    ],
+    "summary": "Intercept, change and replay requests to test a web app you are allowed to test. Short videos, each with a practice file."
+  },
+  {
+    "id": 222,
+    "title": "Hands-on Incident Response: Build an incident playbook",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 180,
+    "rating": 4.6,
+    "reviews": 211,
+    "author": "Mateo Garcia",
+    "publishedAt": "2026-02-27",
+    "tags": [
+      "incident response",
+      "logs",
+      "forensics"
+    ],
+    "summary": "What to do in the first hour of a breach: contain, collect evidence and communicate. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 223,
+    "title": "Secure Code Review: The Essentials",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 45,
+    "rating": 4.6,
+    "reviews": 58,
+    "author": "Ananya Iyer",
+    "publishedAt": "2023-01-12",
+    "tags": [
+      "code review",
+      "secure coding",
+      "vulnerabilities"
+    ],
+    "summary": "Read code like an attacker: injection, broken access checks and leaked secrets. Short videos, each with a practice file."
+  },
+  {
+    "id": 224,
+    "title": "User Interviews Cheat Sheet",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 26,
+    "rating": 4.8,
+    "reviews": 432,
+    "author": "Zoya Khan",
+    "publishedAt": "2023-02-19",
+    "tags": [
+      "research",
+      "interviews",
+      "users"
+    ],
+    "summary": "Ask questions that get honest stories instead of polite opinions. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 225,
+    "title": "Hands-on TypeScript Generics: Build a typed data table",
+    "category": "Development",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 510,
+    "rating": 4.2,
+    "reviews": 363,
+    "author": "Ananya Iyer",
+    "publishedAt": "2026-05-22",
+    "tags": [
+      "typescript",
+      "generics",
+      "types"
+    ],
+    "summary": "Write functions and components that work with many types and still catch mistakes. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 226,
+    "title": "Data Cleaning with pandas: Beyond the Basics",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Workshop",
+    "durationMinutes": 90,
+    "rating": 4.0,
+    "reviews": 89,
+    "author": "Kabir Anand",
+    "publishedAt": "2026-10-03",
+    "tags": [
+      "python",
+      "pandas",
+      "data cleaning"
+    ],
+    "summary": "Find and fix missing values, duplicates, wrong types and messy text in a survey file. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 227,
+    "title": "Getting Started with Computer Vision Basics",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 35,
+    "rating": 4.3,
+    "reviews": 133,
+    "author": "Sana Qureshi",
+    "publishedAt": "2024-05-15",
+    "tags": [
+      "computer vision",
+      "images",
+      "opencv"
+    ],
+    "summary": "Load, resize and label images, then train a model to tell classes apart. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 228,
+    "title": "Typography Basics in Plain Words",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 25,
+    "rating": 4.1,
+    "reviews": 58,
+    "author": "Ananya Iyer",
+    "publishedAt": "2024-12-21",
+    "tags": [
+      "typography",
+      "fonts",
+      "readability"
+    ],
+    "summary": "Choose fonts, sizes and line lengths that make long text easy to read. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 229,
+    "title": "Your First Steps in React Hooks",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 165,
+    "rating": 4.5,
+    "reviews": 170,
+    "author": "Meera Pillai",
+    "publishedAt": "2026-01-14",
+    "tags": [
+      "react",
+      "hooks",
+      "state"
+    ],
+    "summary": "State, effects and custom hooks, and the rules that keep components predictable. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 230,
+    "title": "Computer Vision Basics Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.1,
+    "reviews": 543,
+    "author": "Kabir Anand",
+    "publishedAt": "2026-02-02",
+    "tags": [
+      "computer vision",
+      "images",
+      "opencv"
+    ],
+    "summary": "Load, resize and label images, then train a model to tell classes apart. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 231,
+    "title": "Cryptography Basics Workshop",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 150,
+    "rating": 4.4,
+    "reviews": 1109,
+    "author": "Arjun Nair",
+    "publishedAt": "2023-02-12",
+    "tags": [
+      "cryptography",
+      "encryption",
+      "tls"
+    ],
+    "summary": "Symmetric and public-key encryption, signatures and what TLS does for you. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 232,
+    "title": "Project: A customer retention chart",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 570,
+    "rating": 4.5,
+    "reviews": 194,
+    "author": "Lena Fischer",
+    "publishedAt": "2025-10-19",
+    "tags": [
+      "retention",
+      "cohorts",
+      "sql"
+    ],
+    "summary": "Group users by the month they joined and see who keeps coming back. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 233,
+    "title": "Project: A safe sign-up system",
+    "category": "Security",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 570,
+    "rating": 4.7,
+    "reviews": 187,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2025-05-17",
+    "tags": [
+      "passwords",
+      "hashing",
+      "bcrypt"
+    ],
+    "summary": "Hashing, salts and slow algorithms, and why passwords are never stored as text. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 234,
+    "title": "Power BI Dashboards Clinic: Questions and Answers",
+    "category": "Analytics",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 210,
+    "rating": 4.4,
+    "reviews": 1047,
+    "author": "Zoya Khan",
+    "publishedAt": "2023-09-03",
+    "tags": [
+      "power bi",
+      "dashboards",
+      "dax"
+    ],
+    "summary": "Import data, build a model, write your first DAX measures and share a dashboard. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 235,
+    "title": "Text Classification in Plain Words",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Article",
+    "durationMinutes": 31,
+    "rating": 4.3,
+    "reviews": 105,
+    "author": "Priya Raman",
+    "publishedAt": "2025-10-13",
+    "tags": [
+      "nlp",
+      "text",
+      "classification"
+    ],
+    "summary": "Clean text, turn it into features and sort reviews into positive and negative. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 236,
+    "title": "A Visual Guide to Wireframing",
+    "category": "Design",
+    "level": "Beginner",
+    "format": "Video",
+    "durationMinutes": 40,
+    "rating": 4.1,
+    "reviews": 65,
+    "author": "Meera Pillai",
+    "publishedAt": "2025-03-12",
+    "tags": [
+      "wireframes",
+      "layout",
+      "ux"
+    ],
+    "summary": "Sketch layouts quickly, test the flow and change direction before anything is polished. Short videos, each with a practice file."
+  },
+  {
+    "id": 237,
+    "title": "Linux Permissions Cheat Sheet",
+    "category": "Security",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 19,
+    "rating": 3.5,
+    "reviews": 284,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2023-11-26",
+    "tags": [
+      "linux",
+      "permissions",
+      "hardening"
+    ],
+    "summary": "Users, groups and file modes, and the permission mistakes attackers look for. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 238,
+    "title": "Project: A book recommender",
+    "category": "AI",
+    "level": "Advanced",
+    "format": "Project",
+    "durationMinutes": 540,
+    "rating": 4.5,
+    "reviews": 117,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2025-09-11",
+    "tags": [
+      "recommendations",
+      "collaborative filtering",
+      "python"
+    ],
+    "summary": "Suggest items from what similar people liked, and test whether the suggestions help. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 239,
+    "title": "Project: A weather widget",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 480,
+    "rating": 3.9,
+    "reviews": 109,
+    "author": "Chloe Martin",
+    "publishedAt": "2026-07-30",
+    "tags": [
+      "javascript",
+      "async",
+      "promises"
+    ],
+    "summary": "Promises, async and await, and handling errors without callbacks inside callbacks. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 240,
+    "title": "Docker Containers Workshop",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 165,
+    "rating": 4.2,
+    "reviews": 343,
+    "author": "Vikram Rao",
+    "publishedAt": "2024-01-27",
+    "tags": [
+      "docker",
+      "containers",
+      "images"
+    ],
+    "summary": "Write a Dockerfile, build small images and run several containers together. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 241,
+    "title": "Retrieval-Augmented Generation in Plain Words",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 13,
+    "rating": 3.8,
+    "reviews": 109,
+    "author": "Sana Qureshi",
+    "publishedAt": "2025-09-06",
+    "tags": [
+      "rag",
+      "llms",
+      "vector search"
+    ],
+    "summary": "Let a language model answer from your own documents, with sources it can point to. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 242,
+    "title": "Project: A type scale for a blog",
+    "category": "Design",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 270,
+    "rating": 4.3,
+    "reviews": 260,
+    "author": "Fatima Sheikh",
+    "publishedAt": "2023-01-12",
+    "tags": [
+      "typography",
+      "fonts",
+      "readability"
+    ],
+    "summary": "Choose fonts, sizes and line lengths that make long text easy to read. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 243,
+    "title": "Neural Network Basics for Beginners",
+    "category": "AI",
+    "level": "Beginner",
+    "format": "Project",
+    "durationMinutes": 210,
+    "rating": 4.0,
+    "reviews": 39,
+    "author": "Meera Pillai",
+    "publishedAt": "2023-02-04",
+    "tags": [
+      "neural networks",
+      "deep learning",
+      "python"
+    ],
+    "summary": "Layers, weights and training loops explained with small, runnable examples. You finish with a working project for your portfolio."
+  },
+  {
+    "id": 244,
+    "title": "Serverless Functions Workshop",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 240,
+    "rating": 4.5,
+    "reviews": 404,
+    "author": "Vikram Rao",
+    "publishedAt": "2026-06-07",
+    "tags": [
+      "serverless",
+      "lambda",
+      "apis"
+    ],
+    "summary": "Run code without a server to manage, triggered by requests, files and schedules. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 245,
+    "title": "Linear Regression Explained",
+    "category": "Analytics",
+    "level": "Advanced",
+    "format": "Video",
+    "durationMinutes": 120,
+    "rating": 4.6,
+    "reviews": 277,
+    "author": "Rahul Bhatt",
+    "publishedAt": "2023-12-30",
+    "tags": [
+      "regression",
+      "statistics",
+      "python"
+    ],
+    "summary": "Fit a line, read the coefficients and check whether the model can be trusted. Short videos, each with a practice file."
+  },
+  {
+    "id": 246,
+    "title": "Testing with Vitest in Plain Words",
+    "category": "Development",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 24,
+    "rating": null,
+    "reviews": 0,
+    "author": "Omar Haddad",
+    "publishedAt": "2023-02-21",
+    "tags": [
+      "testing",
+      "javascript",
+      "vitest"
+    ],
+    "summary": "Unit tests, mocks and coverage, and how to write tests that survive refactoring. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 247,
+    "title": "Text Classification Workshop",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Workshop",
+    "durationMinutes": 105,
+    "rating": 4.6,
+    "reviews": 290,
+    "author": "Priya Raman",
+    "publishedAt": "2023-06-15",
+    "tags": [
+      "nlp",
+      "text",
+      "classification"
+    ],
+    "summary": "Clean text, turn it into features and sort reviews into positive and negative. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 248,
+    "title": "Google Sheets Formulas: A Practical Guide",
+    "category": "Analytics",
+    "level": "Beginner",
+    "format": "Article",
+    "durationMinutes": 16,
+    "rating": 4.4,
+    "reviews": 637,
+    "author": "Daniel Okafor",
+    "publishedAt": "2023-12-06",
+    "tags": [
+      "google sheets",
+      "formulas",
+      "spreadsheets"
+    ],
+    "summary": "XLOOKUP, FILTER, QUERY and ARRAYFORMULA for sheets that update themselves. A step-by-step read with copy-ready examples."
+  },
+  {
+    "id": 249,
+    "title": "DNS and Domains in Practice: Live Workshop",
+    "category": "Cloud",
+    "level": "Beginner",
+    "format": "Workshop",
+    "durationMinutes": 255,
+    "rating": 4.2,
+    "reviews": 68,
+    "author": "Chloe Martin",
+    "publishedAt": "2025-11-15",
+    "tags": [
+      "dns",
+      "domains",
+      "https"
+    ],
+    "summary": "How names become addresses, what each record type does and how to move a domain. A recorded live session with exercises and worked answers."
+  },
+  {
+    "id": 250,
+    "title": "Build a bias check for a hiring model",
+    "category": "AI",
+    "level": "Intermediate",
+    "format": "Project",
+    "durationMinutes": 330,
+    "rating": 4.3,
+    "reviews": 34,
+    "author": "Kabir Anand",
+    "publishedAt": "2025-12-31",
+    "tags": [
+      "ethics",
+      "bias",
+      "fairness"
+    ],
+    "summary": "Spot unfair outcomes, document a model honestly and decide when not to use one. You finish with a working project for your portfolio."
+  }
+]
